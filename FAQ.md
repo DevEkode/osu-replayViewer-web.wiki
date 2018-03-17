@@ -1,4 +1,4 @@
-## I've downloaded my replay file from the website but osu! tell me that is corrupted.
+## I've downloaded my replay file from the website but osu! tells me that is corrupted.
 
 It's due to a windows security. Right click on your replay file, click on properties and click unlock.
 
